@@ -13,34 +13,46 @@
     "Material": "Solid",
     "DrawType": "Cube",
     "Group": "Dirt",
-    "Flags": {},
-    "Gathering": {
-      "Breaking": {
-        "GatherType": "Soils"
-      }
+    "Flags": {
+      "IsUsable": true
     },
-    "BlockParticleSetId": "Sand",
-    "Textures": [
+    "BlockEntity": {
+      "Components": {}
+    },
+    "CustomModelTexture": [
       {
-        "All": "BlockTextures/Example_Block.png",
-        "Weight": 1
+        "Texture": "BlockTextures/Example_Block.png"
       }
     ],
-    "ParticleColor": "#3d3e3e",
-    "BlockSoundSetId": "Gravel",
-    "TransitionTexture": "BlockTextures/Transition_Ashes.png",
-    "TransitionToGroups": [
-      "Stone",
-      "Lava",
-      "Dirt"
-    ]
+    "Textures": [
+      {
+        "All": "BlockTextures/Example_Block.png"
+      }
+    ],
+    "Interactions": {
+      "Use": "SomeInteraction"
+    }
   },
-  "Tags": {
-    "Type": [
-      "Soil"
-    ]
+  "Gathering": {
+    "Breaking": {
+      "GatherType": "Soils"
+    }
   },
-  "ItemSoundSetId": "ISS_Blocks_Soft",
+  "BlockParticleSetId": "Sand",
+  "Textures": [
+    {
+      "All": "BlockTextures/Example_Block.png",
+      "Weight": 1
+    }
+  ],
+  "ParticleColor": "#3d3e3e",
+  "BlockSoundSetId": "Gravel",
+  "TransitionTexture": "BlockTextures/Transition_Ashes.png",
+  "TransitionToGroups": [
+    "Stone",
+    "Lava",
+    "Dirt"
+  ],
   "IconProperties": {
     "Scale": 0.58823,
     "Rotation": [
