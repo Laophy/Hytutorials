@@ -1,5 +1,6 @@
 package com.LakeCountryGames.plugin;
 
+import com.LakeCountryGames.plugin.events.CustomBlockBreak;
 import com.LakeCountryGames.plugin.interactions.SomeInteraction;
 import com.hypixel.hytale.logger.HytaleLogger;
 import com.hypixel.hytale.server.core.modules.interaction.interaction.config.Interaction;
@@ -19,6 +20,8 @@ public class Plugin extends JavaPlugin {
     @Override
     protected void setup() {
         this.getCommandRegistry().registerCommand(new ExampleCommand(this.getName(), this.getManifest().getVersion().toString()));
+
+        this.getEntityStoreRegistry().registerSystem(new CustomBlockBreak());
 
         this.getCodecRegistry(Interaction.CODEC)
                 .register("SomeInteraction", SomeInteraction.class, SomeInteraction.CODEC);
